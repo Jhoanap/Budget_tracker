@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="script.js"></script>
+ </head>
+<body>
+    <div class="container">
+        <h1>BUDGET TRACKER</h1>
+        <div id="income" class="section">
+        <h2 class="section-title"> Income:</h2>
+        <input type="text" id="income-description" placeholder="Income Description" class="input">
+        <input type="number" id="income-amount" placeholder="Income Amount" class="input">
+        <button onclick="budget.addIncome(document.getElementById('income-description').value, parseFloat(document.getElementById('income-amount').value))" class="button">Submit</button>
+<!--when button is pressed it grabs both input values, and converts income amount into numbers using parseFloat and calls the method to add it -->
+    </div>
+
+  
+    <div id="expenses" class="section">
+        <h2 class="section-title">Expense:</h2>
+        <input type="text" id="expense-description" placeholder="Expense Description" class="input">
+        <input type="number" id="expense-amount" placeholder="Expense Amount" class="input">
+        <button onclick="budget.addExpense(document.getElementById('expense-description').value, parseFloat(document.getElementById('expense-amount').value))" class="button">Submit</button>
+<!--when button is pressed it grabs the input values and converts it to numbers, then it proceeds to call the method to add it -->
+    </div>
+
+    <div id="budget" class="section">
+        <h2 class="section-title">Total Income :</h2>
+        <p id="total-income" class="total"></p> 
+        <h2 class="section-title">Total Expenses :</h2>
+        <p id="total-expenses" class="total"></p>
+        <h2 class="section-title">Total Budget :</h2>
+        <p id="total-budget" class="total"></p>
+    </div>
+                                                                                                                                                                                                                                                                    
+</body>
+</html>

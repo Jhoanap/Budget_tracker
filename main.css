@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(to right, #4169e1, #89CFF0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: large;
+}
+
+h1 {
+  color: #0C0CF2;
+  text-align: center;
+  text-shadow: 1px 1px 2px black;
+}
+
+.container {
+  background-color: #E5F3FD;
+  width: 35%;
+  margin: 0 auto;
+  margin-top: 80px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+.section {
+  padding: 10px;
+}
+
+.section-title {
+  color: #0C0CF2;
+  text-shadow: 0.5px 0.5px 1px black;
+}
+
+input {
+  padding: 5px;
+}
+
+.button {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  border-radius: 5px;
+  background-color: #89CFF0;
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 1.5rem;
+  }
+  .container {
+    width: 50%;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    width: 45%;
+  }
+}/*# sourceMappingURL=main.css.map */
